@@ -9,9 +9,13 @@ O Azure é um dos principais serviços de cloud disponíveis atualmente. Contant
 * Baixo custo de entrada
 * Segura, flexível e confiável
 
-
-
 ## Evolução da TI tradicional para ágil
+| Tradicional | Ágil |
+|----|------------------------------|
+| Entrega no final do projeto  | Entrega incremental      |
+| Extenso levantamento de requisitos  | Requisitos são defindos quando necessários      |
+| Escopo fechado  | Escopo flexível      |
+| Separação entre equipes  | Colaboração entre equipes      |
 
 
 
