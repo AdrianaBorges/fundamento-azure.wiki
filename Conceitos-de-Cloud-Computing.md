@@ -4,6 +4,11 @@ TÓPICOS
 
 ## O que é cloud computing?
 
+* Computação em nuvem ou simplesmente nuvem
+* Forma de acessar infraestrutura de TI como um serviço
+* Acesso realizado a partir da Internet
+* Baixo custo de entrada
+* Segura, flexível e confiável
 
 
 
