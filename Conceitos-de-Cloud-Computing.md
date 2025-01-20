@@ -1,8 +1,35 @@
 O Azure é um dos principais serviços de cloud disponíveis atualmente. Contanto com uma variedade imensa de serviços, com o Azure é possível executar qualquer aplicação em nuvem, seja ela desenvolvida em Windows ou Linux, de forma segura e escalável. Abordaremos os conceitos de Cloud Computing e os recursos do Azure. Dentre várias outras coisas, compreender conceitos básicos e termos utilizados com Cloud Computing, conhecer o funcionamento do Azure, suas regiões e como é sua organização de recursos, ter uma visão geral dos principais serviços de computação, storage, banco de dados, redes do Azure e muito mais.
 
+TÓPICOS
+
+# O que é cloud computing?
 
 
-# O que são módulos?
+
+***
+# Evolução da TI tradicional para ágil
+
+
+
+
+***
+# As característica básicas de um serviço em cloud
+
+
+***
+# Modelos de precificação
+
+
+
+***
+# Quando escolher infraestrutura própria ou cloud?
+
+
+
+
+
+
+
 
 Módulos são scripts reaproveitáveis, que utilizamos bastante programando em Node;
 Eles são divididos em três categorias;
