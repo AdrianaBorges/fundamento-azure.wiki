@@ -2,27 +2,27 @@ O Azure é um dos principais serviços de cloud disponíveis atualmente. Contant
 
 TÓPICOS
 
-# O que é cloud computing?
-
-
-
-***
-# Evolução da TI tradicional para ágil
+## O que é cloud computing?
 
 
 
 
-***
-# As característica básicas de um serviço em cloud
-
-
-***
-# Modelos de precificação
+## Evolução da TI tradicional para ágil
 
 
 
-***
-# Quando escolher infraestrutura própria ou cloud?
+
+
+## As característica básicas de um serviço em cloud
+
+
+
+## Modelos de precificação
+
+
+
+
+## Quando escolher infraestrutura própria ou cloud?
 
 
 
