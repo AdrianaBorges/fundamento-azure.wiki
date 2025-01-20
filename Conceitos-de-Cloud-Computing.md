@@ -17,12 +17,16 @@ O Azure é um dos principais serviços de cloud disponíveis atualmente. Contant
 | Escopo fechado  | Escopo flexível      |
 | Separação entre equipes  | Colaboração entre equipes      |
 
-
-
-
-
 ## As característica básicas de um serviço em cloud
 
+ * **Alta disponibilidade**
+    + Capacidade do sistema se manter disponível
+    + Minimizar interrupções dos serviços (uptime 99.99%)
+    + Redundância
+ 
+ * **Tolerância a falhas**
+    + Habilidade do sistema se manter operacional em situações de falhas
+    + Contempla abordagens proativas e reativas
 
 
 ## Modelos de precificação
