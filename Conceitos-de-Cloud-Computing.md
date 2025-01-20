@@ -1,9 +1,8 @@
 O Azure é um dos principais serviços de cloud disponíveis atualmente. Contanto com uma variedade imensa de serviços, com o Azure é possível executar qualquer aplicação em nuvem, seja ela desenvolvida em Windows ou Linux, de forma segura e escalável. Abordaremos os conceitos de Cloud Computing e os recursos do Azure. Dentre várias outras coisas, compreender conceitos básicos e termos utilizados com Cloud Computing, conhecer o funcionamento do Azure, suas regiões e como é sua organização de recursos, ter uma visão geral dos principais serviços de computação, storage, banco de dados, redes do Azure e muito mais.
 
-TÓPICOS
+# TÓPICOS
 
-## O que é cloud computing?
-
+### O que é cloud computing?
 * Computação em nuvem ou simplesmente nuvem
 * Forma de acessar infraestrutura de TI como um serviço
 * Acesso realizado a partir da Internet
